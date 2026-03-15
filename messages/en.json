@@ -1,0 +1,110 @@
+{
+  "Nav": {
+    "about": "About",
+    "services": "Services",
+    "how-we-work": "How We Work",
+    "contact": "Contact",
+    "start-a-project": "Start your project",
+    "rights-reserved": "All rights reserved"
+  },
+  "Home": {
+    "hero": {
+      "tagline": "Software Consultancy",
+      "title": "Custom software that <highlight>fits your business</highlight>",
+      "title-support": "Built for entrepreneurs who think bigger. We turn your vision into scalable, production-ready software — without the overhead of a large agency.",
+      "cta-button-text": "Start your project",
+      "cta-button-text-support": "See Our Services"
+    },
+    "about": {
+      "tagline": "About us",
+      "title": "The piece that holds everything together",
+      "long-text": [
+        "Keystone is a software consultancy built for entrepreneurs and growing businesses. We partner with founders and business leaders to design, build, and ship software that actually solves problems.",
+        "Our name says it all. In architecture, the keystone is the central piece locks everything in place. That's exactly what we do for your business — we provide the technical backbone that makes everything else work."
+      ],
+      "values": [
+        {
+          "title": "Entrepreneur-first mindset",
+          "desc": "We understand the speed, constraints, and ambition that come with building a business. We don't slow you down."
+        },
+        {
+          "title": "No unnecessary overhead",
+          "desc": "Direct access to the people actually building your product. No account managers, no layers, no surprises."
+        },
+        {
+          "title": "Built to scale",
+          "desc": "We don't just write code that works today. We build foundations that grow with your business."
+        }
+      ]
+    },
+    "services": {
+      "tagline": "What we do",
+      "hook": "Everything you need to ship",
+      "hook-support": "End-to-end software services designed around your business — not the other way around.",
+      "services": [
+        {
+          "icon": "⬡",
+          "title": "Custom Software Development",
+          "desc": "From MVPs to full-scale platforms, we design and build software tailored to your exact business needs — not off-the-shelf templates."
+        },
+        {
+          "icon": "◈",
+          "title": "Technical Consulting",
+          "desc": "Not sure where to start? We help you make the right technical decisions early — so you don't pay for them later."
+        },
+        {
+          "icon": "◉",
+          "title": "Product Strategy",
+          "desc": "We align your software roadmap with your business goals, helping you prioritize features that drive real growth."
+        },
+        {
+          "icon": "⬙",
+          "title": "API & Integrations",
+          "desc": "Connect your tools, automate your workflows, and eliminate manual processes that slow your team down."
+        },
+        {
+          "icon": "◎",
+          "title": "Web & Mobile Applications",
+          "desc": "Modern, fast, and responsive applications that your users will actually enjoy using — on any device."
+        },
+        {
+          "icon": "⬡",
+          "title": "Ongoing Support & Maintenance",
+          "desc": "We don't just ship and disappear. We're a long-term partner — monitoring, iterating, and scaling your product as you grow."
+        }
+      ]
+    },
+    "process": {
+      "tagline": "What we do",
+      "hook": "A process built for clarity",
+      "hook-support": "No black boxes. You know exactly what's happening at every stage of the project.",
+      "steps": [
+        {
+          "title": "Discover",
+          "desc": "We start by deeply understanding your business, your users, and your goals. No assumptions, just listening."
+        },
+        {
+          "title": "Design",
+          "desc": "We map out the solution — architecture, user flows, and technical decisions — before writing a single line of code."
+        },
+        {
+          "title": "Build",
+          "desc": "We develop iteratively in short cycles, with regular demos and checkpoints so you're always in the loop."
+        },
+        {
+          "title": "Launch",
+          "desc": "We deploy to production, run thorough testing, and make sure everything works exactly as expected."
+        },
+        {
+          "title": "Grow",
+          "desc": "We stay on as your technical partner — supporting, iterating, and scaling your product as your business evolves."
+        }
+      ]
+    },
+    "contact": {
+      "title": "Ready to build something great?",
+      "subtitle": "Tell us about your project. We'll get back to you within 24 hours and set up a free discovery call — no commitment, no sales pitch.",
+      "alternate-contact": "Or reach us on <href>LinkedIn</href>"
+    }
+  }
+}

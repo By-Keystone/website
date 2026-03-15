@@ -1,0 +1,110 @@
+{
+  "Nav": {
+    "about": "Sobre Nosotros",
+    "services": "Servicios",
+    "how-we-work": "Como trabajamos",
+    "contact": "Contacto",
+    "start-a-project": "Empieza tu proyecto",
+    "rights-reserved": "Todos los derechos reservados"
+  },
+  "Home": {
+    "hero": {
+      "tagline": "Consultoría de Software",
+      "title": "Software personalizado que <highlight>se adapta a tu negocio</highlight>",
+      "title-support": "Hecho para emprendedores que piensan en grande. Convertimos tu visión en software escalable y listo para producción — sin los costos de una gran agencia.",
+      "cta-button-text": "Empieza tu proyecto",
+      "cta-button-text-support": "Mira nuestros servicios"
+    },
+    "about": {
+      "tagline": "Sobre Nosotros",
+      "title": "La pieza que lo mantiene todo unido",
+      "long-text": [
+        "Keystone es una consultoría de software creada para emprendedores y negocios en crecimiento. Nos asociamos con fundadores y líderes empresariales para diseñar, construir y lanzar software que realmente resuelve problemas.",
+        "Nuestro nombre lo dice todo. En arquitectura, la clave de arco es la pieza central que mantiene todo en su lugar. Eso es exactamente lo que hacemos por tu negocio — proporcionamos la columna vertebral técnica que hace que todo funcione."
+      ],
+      "values": [
+        {
+          "title": "Mentalidad orientada al emprendedor",
+          "desc": "Entendemos la velocidad, las limitaciones y la ambición que conlleva construir un negocio. No te frenamos."
+        },
+        {
+          "title": "Sin gastos innecesarios",
+          "desc": "Acceso directo a las personas que realmente construyen tu producto. Sin gerentes de cuenta, sin intermediarios, sin sorpresas."
+        },
+        {
+          "title": "Construido para escalar",
+          "desc": "No solo escribimos código que funciona hoy. Construimos bases que crecen junto con tu negocio."
+        }
+      ]
+    },
+    "services": {
+      "tagline": "Lo que hacemos",
+      "hook": "Todo lo que necesitas para empezar",
+      "hook-support": "Servicios de software de extremo a extremo diseñados alrededor de tu negocio — no al revés.",
+      "services": [
+        {
+          "icon": "⬡",
+          "title": "Desarrollo de Software Personalizado",
+          "desc": "Desde MVPs hasta plataformas a gran escala, diseñamos y construimos software adaptado a tus necesidades exactas — no plantillas prediseñadas."
+        },
+        {
+          "icon": "◈",
+          "title": "Consultoría Técnica",
+          "desc": "Alineamos tu hoja de ruta de software con tus objetivos de negocio, ayudándote a priorizar las funciones que impulsan el crecimiento real."
+        },
+        {
+          "icon": "◉",
+          "title": "Estrategia de Producto",
+          "desc": "Alineamos tu hoja de ruta de software con tus objetivos de negocio, ayudándote a priorizar las funciones que impulsan el crecimiento real."
+        },
+        {
+          "icon": "⬙",
+          "title": "APIs e Integraciones",
+          "desc": "Conecta tus herramientas, automatiza tus flujos de trabajo y elimina los procesos manuales que frenan a tu equipo."
+        },
+        {
+          "icon": "◎",
+          "title": "Aplicaciones Web y Móviles",
+          "desc": "Aplicaciones modernas, rápidas y responsivas que tus usuarios disfrutarán usar — en cualquier dispositivo."
+        },
+        {
+          "icon": "⬡",
+          "title": "Soporte y Mantenimiento Continuo",
+          "desc": "No solo lanzamos y desaparecemos. Somos un socio a largo plazo — monitoreando, iterando y escalando tu producto mientras creces."
+        }
+      ]
+    },
+    "process": {
+      "tagline": "Cómo trabajamos",
+      "hook": "Un proceso construido para la claridad",
+      "hook-support": "Sin cajas negras. Sabes exactamente qué está pasando en cada etapa del proyecto.",
+      "steps": [
+        {
+          "title": "Descubrir",
+          "desc": "Empezamos entendiendo profundamente tu negocio, tus usuarios y tus objetivos. Sin suposiciones, solo escuchando."
+        },
+        {
+          "title": "Diseñar",
+          "desc": "Trazamos la solución — arquitectura, flujos de usuario y decisiones técnicas — antes de escribir una sola línea de código."
+        },
+        {
+          "title": "Construir",
+          "desc": "Desarrollamos de forma iterativa en ciclos cortos, con demostraciones y puntos de control regulares para que siempre estés al tanto."
+        },
+        {
+          "title": "Lanzar",
+          "desc": "Desplegamos en producción, realizamos pruebas exhaustivas y nos aseguramos de que todo funcione exactamente como se esperaba."
+        },
+        {
+          "title": "Crecer",
+          "desc": "Permanecemos como tu socio técnico — apoyando, iterando y escalando tu producto conforme tu negocio evoluciona."
+        }
+      ]
+    },
+    "contact": {
+      "title": "¿Listo para construir algo grande?",
+      "subtitle": "Cuéntanos sobre tu proyecto. Te responderemos en menos de 24 horas y organizaremos una llamada de descubrimiento gratuita — sin compromiso, sin discurso de ventas.",
+      "alternate-contact": "O contáctanos en <href>LinkedIn</href>"
+    }
+  }
+}
