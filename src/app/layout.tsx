@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import { NextIntlClientProvider } from "next-intl";
 import { Nav } from "@/components/Layout/Nav";
 import { Footer } from "@/components/Layout/Footer";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -31,12 +32,11 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
+        <Analytics />
         <NextIntlClientProvider>
-          <>
-            <Nav />
-            {children}
-            <Footer />
-          </>
+          <Nav />
+          {children}
+          <Footer />
         </NextIntlClientProvider>
       </body>
     </html>
